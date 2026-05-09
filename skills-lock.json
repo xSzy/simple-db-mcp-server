@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "mcp-server-patterns": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "computedHash": "d669a938ced6f6d6ba0cd8458af134ea94ac419a81b64fa1033d2bf6266b5162"
+    }
+  }
+}
